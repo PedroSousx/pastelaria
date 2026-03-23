@@ -111,8 +111,8 @@ export default function PasteisPage() {
               <div className="card-image">
                 <img
                   src={pastel.imagem}
-                  className={pastel.esgotado ? "sold-out-image pastel-photo" : "pastel-photo"} alt={pastel.nome}
-                  className={pastel.esgotado ? "sold-out-image" : ""}
+                  alt={pastel.nome}
+                  className={pastel.esgotado ? "sold-out-image pastel-photo" : "pastel-photo"}
                 />
                 {pastel.esgotado && <span className="sold-out">Esgotado</span>}
               </div>
