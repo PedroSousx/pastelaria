@@ -379,7 +379,8 @@ a {
   font-size: 12px;
   font-weight: 600;
 }
-$insert`n`n@media (max-width: 720px) {
+
+@media (max-width: 720px) {
   .topbar {
     position: static;
     flex-direction: column;
